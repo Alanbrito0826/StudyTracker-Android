@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StudyTracker</string>
+    <string name="subtitulo_app">Tu día, organizado</string>
+    <string name="seccion_materias">MATERIAS DEL CUATRIMESTRE</string>
+    <string name="materia_mate">Matemáticas</string>
+    <string name="materia_fisica">Física</string>
+    <string name="ver_detalles">Ver detalles</string>
+    <string name="titulo_tareas">Tareas pendientes</string>
+    <string name="tarea_1_titulo">Entregar Tarea 1 de Matemáticas</string>
+    <string name="tarea_1_hora">Hoy • 18:00</string>
+    <string name="etiqueta_urgente">URGENTE</string>
+    <string name="titulo_detalle">Detalles de Materia</string>
+    <string name="descripcion_detalle">Aquí verás el progreso, apuntes y próximas entregas de tu materia seleccionada.</string>
+    <string name="btn_regresar">Regresar al inicio</string>
+</resources>
